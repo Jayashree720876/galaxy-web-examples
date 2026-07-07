@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Solar System</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+#solar{
+    height:98vh;
+    width:99vw;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background-image:url("https://images.unsplash.com/photo-1538370965046-79c0d6907d47?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8Z2FsYXh5JTIwd2FsbHBhcGVyfGVufDB8fDB8fHww");
+    background-size:cover;
+    position:relative;
+}
+
+/* Sun */
+#sun{
+    height:100px;
+    width:100px;
+    border-radius:50%;
+    background-image:url("https://static.vecteezy.com/system/resources/thumbnails/049/731/430/small_2x/the-sun-s-fiery-surface-a-celestial-ball-of-plasma-with-a-transparent-background-png.png");
+    background-size:cover;
+    position:absolute;
+}
+
+/* Common Orbit */
+.orbit{
+    position:absolute;
+    border:2px solid white;
+    border-radius:50%;
+    animation:rotate linear infinite;
+}
+
+@keyframes rotate{
+    from{
+        transform:rotate(0deg);
+    }
+    to{
+        transform:rotate(360deg);
+    }
+}
+
+/* Mercury */
+#circle1{
+    height:180px;
+    width:180px;
+    animation-duration:5s;
+}
+#mercury{
+    height:20px;
+    width:20px;
+    background:gray;
+    border-radius:50%;
+    position:absolute;
+    top:80px;
+    left:170px;
+}
+
+/* Venus */
+#circle2{
+    height:260px;
+    width:260px;
+    animation-duration:8s;
+}
+#venus{
+    height:25px;
+    width:25px;
+    background:orange;
+    border-radius:50%;
+    position:absolute;
+    top:118px;
+    left:248px;
+}
+
+/* Earth */
+#circle3{
+    height:340px;
+    width:340px;
+    animation-duration:12s;
+}
+#earth{
+    height:28px;
+    width:28px;
+    background:deepskyblue;
+    border-radius:50%;
+    position:absolute;
+    top:156px;
+    left:328px;
+}
+
+/* Mars */
+#circle4{
+    height:420px;
+    width:420px;
+    animation-duration:16s;
+}
+#mars{
+    height:24px;
+    width:24px;
+    background:red;
+    border-radius:50%;
+    position:absolute;
+    top:198px;
+    left:406px;
+}
+</style>
+</head>
+
+<body>
+
+<div id="solar">
+
+    <div id="circle1" class="orbit">
+        <div id="mercury"></div>
+    </div>
+
+    <div id="circle2" class="orbit">
+        <div id="venus"></div>
+    </div>
+
+    <div id="circle3" class="orbit">
+        <div id="earth"></div>
+    </div>
+
+    <div id="circle4" class="orbit">
+        <div id="mars"></div>
+    </div>
+
+    <div id="sun"></div>
+
+</div>
+
+</body>
+</html>
